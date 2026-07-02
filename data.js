@@ -107,6 +107,16 @@ const IMAGES = [
     "h": 1024
   },
   {
+    "file": "jidi_arrival_00001_.png",
+    "w": 768,
+    "h": 536
+  },
+  {
+    "file": "jidi_arrival_00002_.png",
+    "w": 768,
+    "h": 536
+  },
+  {
     "file": "jidi_closeup_00001_.png",
     "w": 712,
     "h": 768
@@ -152,6 +162,196 @@ const IMAGES = [
     "h": 1024
   },
   {
+    "file": "jidi_ddd_00001_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_ddd_00002_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_ddd_00003_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_ddd_00004_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_ddd_00005_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_ddd_00006_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_ddd_00007_.png",
+    "w": 1024,
+    "h": 648
+  },
+  {
+    "file": "jidi_ddd_00008_.png",
+    "w": 1024,
+    "h": 648
+  },
+  {
+    "file": "jidi_ddd_00009_.png",
+    "w": 1024,
+    "h": 648
+  },
+  {
+    "file": "jidi_ddd_00010_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_ddd_00011_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_4dir_00001_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_4dir_00002_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_4dir_00003_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_4dir_00004_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_aerial_00001_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_aerial_00002_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_aerial_00003_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_aerial_00004_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_aerial_00005_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_aerial_00006_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_axo_00001_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_axo_00002_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_axo_00003_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_axo_00004_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_closeup_00001_.png",
+    "w": 712,
+    "h": 768
+  },
+  {
+    "file": "jidi_elev_closeup_00002_.png",
+    "w": 680,
+    "h": 768
+  },
+  {
+    "file": "jidi_elev_closeup_00003_.png",
+    "w": 768,
+    "h": 648
+  },
+  {
+    "file": "jidi_elev_closeup_00004_.png",
+    "w": 768,
+    "h": 768
+  },
+  {
+    "file": "jidi_elev_south_00001_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_south_00002_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elev_south_00003_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elevation_00001_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elevation_00002_.png",
+    "w": 712,
+    "h": 768
+  },
+  {
+    "file": "jidi_elevation_00003_.png",
+    "w": 680,
+    "h": 768
+  },
+  {
+    "file": "jidi_elevation_00004_.png",
+    "w": 768,
+    "h": 648
+  },
+  {
+    "file": "jidi_elevation_00005_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_elevation_00006_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
     "file": "jidi_entry_plaza_00001_.png",
     "w": 768,
     "h": 536
@@ -160,6 +360,66 @@ const IMAGES = [
     "file": "jidi_entry_plaza_00002_.png",
     "w": 768,
     "h": 536
+  },
+  {
+    "file": "jidi_facade_h10_00001_.png",
+    "w": 768,
+    "h": 648
+  },
+  {
+    "file": "jidi_facade_h10_00002_.png",
+    "w": 768,
+    "h": 648
+  },
+  {
+    "file": "jidi_facade_h17_00001_.png",
+    "w": 680,
+    "h": 768
+  },
+  {
+    "file": "jidi_facade_h17_00002_.png",
+    "w": 680,
+    "h": 768
+  },
+  {
+    "file": "jidi_facade_h18_00001_.png",
+    "w": 712,
+    "h": 768
+  },
+  {
+    "file": "jidi_facade_h18_00002_.png",
+    "w": 712,
+    "h": 768
+  },
+  {
+    "file": "jidi_far60_00001_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_far60_00002_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_far60_00003_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_far60_00004_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_far60_00005_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_far60_00006_.png",
+    "w": 912,
+    "h": 1024
   },
   {
     "file": "jidi_full_00001_.png",
@@ -217,6 +477,41 @@ const IMAGES = [
     "h": 1024
   },
   {
+    "file": "jidi_poolside_00001_.png",
+    "w": 760,
+    "h": 672
+  },
+  {
+    "file": "jidi_poolside_00002_.png",
+    "w": 760,
+    "h": 672
+  },
+  {
+    "file": "jidi_resort_00001_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_resort_00002_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_resort_00003_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_resort_00004_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
+    "file": "jidi_resort_00005_.png",
+    "w": 912,
+    "h": 1024
+  },
+  {
     "file": "jidi_rotate_00001_.png",
     "w": 912,
     "h": 1024
@@ -265,6 +560,16 @@ const IMAGES = [
     "file": "jidi_surfhall_pool_00002_.png",
     "w": 760,
     "h": 672
+  },
+  {
+    "file": "jidi_walkway_00001_.png",
+    "w": 768,
+    "h": 536
+  },
+  {
+    "file": "jidi_walkway_00002_.png",
+    "w": 768,
+    "h": 536
   }
 ];
 
@@ -306,45 +611,135 @@ const CATEGORIES = [
     "start": 15
   },
   {
+    "key": "jidi_arrival",
+    "label": "Jidi Arrival",
+    "count": 2,
+    "start": 21
+  },
+  {
     "key": "jidi_closeup",
     "label": "Jidi Closeup",
     "count": 4,
-    "start": 21
+    "start": 23
   },
   {
     "key": "jidi_concept",
     "label": "Jidi Concept",
     "count": 5,
-    "start": 25
+    "start": 27
+  },
+  {
+    "key": "jidi_ddd",
+    "label": "Jidi Ddd",
+    "count": 11,
+    "start": 32
+  },
+  {
+    "key": "jidi_elev_4dir",
+    "label": "Jidi Elev 4dir",
+    "count": 4,
+    "start": 43
+  },
+  {
+    "key": "jidi_elev_aerial",
+    "label": "Jidi Elev Aerial",
+    "count": 6,
+    "start": 47
+  },
+  {
+    "key": "jidi_elev_axo",
+    "label": "Jidi Elev Axo",
+    "count": 4,
+    "start": 53
+  },
+  {
+    "key": "jidi_elev_closeup",
+    "label": "Jidi Elev Closeup",
+    "count": 4,
+    "start": 57
+  },
+  {
+    "key": "jidi_elev_south",
+    "label": "Jidi Elev South",
+    "count": 3,
+    "start": 61
+  },
+  {
+    "key": "jidi_elevation",
+    "label": "Jidi Elevation",
+    "count": 6,
+    "start": 64
   },
   {
     "key": "jidi_entry_plaza",
     "label": "Jidi Entry Plaza",
     "count": 2,
-    "start": 30
+    "start": 70
+  },
+  {
+    "key": "jidi_facade_h10",
+    "label": "Jidi Facade H10",
+    "count": 2,
+    "start": 72
+  },
+  {
+    "key": "jidi_facade_h17",
+    "label": "Jidi Facade H17",
+    "count": 2,
+    "start": 74
+  },
+  {
+    "key": "jidi_facade_h18",
+    "label": "Jidi Facade H18",
+    "count": 2,
+    "start": 76
+  },
+  {
+    "key": "jidi_far60",
+    "label": "Jidi Far60",
+    "count": 6,
+    "start": 78
   },
   {
     "key": "jidi_full",
     "label": "Jidi Full",
     "count": 5,
-    "start": 32
+    "start": 84
   },
   {
     "key": "jidi_plan",
     "label": "Jidi Plan",
     "count": 6,
-    "start": 37
+    "start": 89
+  },
+  {
+    "key": "jidi_poolside",
+    "label": "Jidi Poolside",
+    "count": 2,
+    "start": 95
+  },
+  {
+    "key": "jidi_resort",
+    "label": "Jidi Resort",
+    "count": 5,
+    "start": 97
   },
   {
     "key": "jidi_rotate",
     "label": "Jidi Rotate",
     "count": 8,
-    "start": 43
+    "start": 102
   },
   {
     "key": "jidi_surfhall_pool",
     "label": "Jidi Surfhall Pool",
     "count": 2,
-    "start": 51
+    "start": 110
+  },
+  {
+    "key": "jidi_walkway",
+    "label": "Jidi Walkway",
+    "count": 2,
+    "start": 112
   }
 ];
