@@ -1,0 +1,6 @@
+.omc/
+.playwright-mcp/
+.DS_Store
+*.pyc
+__pycache__/
+showcase.html
